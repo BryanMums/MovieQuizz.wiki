@@ -2,7 +2,7 @@ A little slack bot that ask random questions about movies.
 
 ***
 
-## Commands
+## How to use
 
 ### Simple questions
 
