@@ -6,38 +6,19 @@ A little slack bot that ask random questions about movies.
 
 ### Simple questions
 
-* moviequizz **ask**
+*  **ask**
 
-> Ask a random textual or image question.
+> Ask a random textual question
 
-* moviequizz **ask** text
+*  **rank**
 
-> Ask a random textual question.
+> Shows your position and score
 
-* moviequizz **ask** image
 
-> Ask a random image question.
+*  **ranking**
 
-### Full Quizz
+> Shows the best players in the world
 
-* moviequizz **start** quizz
+*  **help**
 
-> Start a full quizz of 5 questions with either textual or image questions.
-
-* moviequizz **start** quizz text
-
-> Start a full quizz of 5 questions with only textual questions.
-
-* moviequizz **start** quizz image
-
-> Start a full quizz of 5 questions with only illustrated questions.
-
-* moviequizz **stop** quizz
-
-> Stop the current quizz.
-
-### Other commands
-
-* moviequizz **show** rank
-* moviequizz **show** trailer x
-* moviequizz **show** synopyis x
+> Shows the help
